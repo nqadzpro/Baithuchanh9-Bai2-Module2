@@ -1,0 +1,4 @@
+Kĩ thuật 1 : 
+Code Hoisting (Object Hoisting): Đưa việc tạo đối tượng ra ngoài vòng lặp
+Loop Invariant Code Motion: Đưa phép tính không đổi ra ngoài vòng lặp
+Early Exit: Dừng vòng lặp ngay khi đạt điều kiện
